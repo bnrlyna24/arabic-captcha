@@ -1,0 +1,12 @@
+pillow
+numpy
+arabic-reshaper
+python-bidi
+pytesseract
+opencv-python-headless
+gradio
+datasets
+torch
+torchvision
+matplotlib
+pandas
