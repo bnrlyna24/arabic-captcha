@@ -6,3 +6,5 @@ data/generated/
 *.pt
 *.pth
 .DS_Store
+clean/
+fonts/
